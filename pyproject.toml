@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp-arduino-server"
+name = "iflow-mcp_volt23-mcp-arduino-server"
 version = "0.1.5" # Start with an initial version
 authors = [
   { name="Volt23", email="ernesto.volt@me.com" },
@@ -39,7 +39,7 @@ dependencies = [
 
 # Optional: Define command-line scripts
 [project.scripts]
-mcp-arduino-server = "mcp_arduino_server.server:main"
+iflow-mcp_volt23-mcp-arduino-server = "mcp_arduino_server.server:main"
 
 # Optional: Links for PyPI
 [project.urls]
